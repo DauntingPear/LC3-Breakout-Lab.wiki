@@ -4,6 +4,7 @@ Originally authored by Mark. D Hill on 03/14/2007. Updated by Adrian Brady 03/28
 `PC': incremented PC.` `setcc(): set condition codes N, Z, and P.` `mem[A]: memory contents at address A.`
 `SEXT(immediate): sign-extend immediate to 16-bits.` `ZEXT(immediate): zero-extend immediate to 16 bits.`
 
+```
 <==== ADD ====>
  15  14  13  12  11  10   9   8   7   6   5   4   3   2   1   0
 +---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+ ADD DR. SR1, SR2 ; Addition
@@ -118,3 +119,4 @@ Originally authored by Mark. D Hill on 03/14/2007. Updated by Adrian Brady 03/28
  +------+-----------+---------------------------------------------------------------------------------------+
  | PUTS | TRAP 0x22 | Write null-terminated string to console. Address of string is in R0.                  |
  +------+-----------+---------------------------------------------------------------------------------------+
+```
