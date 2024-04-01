@@ -1,1 +1,1 @@
-Welcome to the LC3-Breakout-Lab wiki!
+LC-3 Wiki.
