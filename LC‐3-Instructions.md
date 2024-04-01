@@ -6,7 +6,7 @@ Originally authored by Mark. D Hill on 03/14/2007. Updated by Adrian Brady 03/28
 `SEXT(immediate)`: sign-extend immediate to 16-bits.
 `ZEXT(immediate)`: zero-extend immediate to 16 bits.
 
-## ADD
+## ADD - `0001`
 ```
  15  14  13  12  11  10   9   8   7   6   5   4   3   2   1   0
 +---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+ ADD DR. SR1, SR2 ; Addition
