@@ -1,7 +1,10 @@
 Originally authored by Mark. D Hill on 03/14/2007. Updated by Adrian Brady 03/28/2024
 
-`PC': incremented PC.` `setcc(): set condition codes N, Z, and P.` `mem[A]: memory contents at address A.`
-`SEXT(immediate): sign-extend immediate to 16-bits.` `ZEXT(immediate): zero-extend immediate to 16 bits.`
+`PC'`: incremented PC.
+`setcc()`: set condition codes N, Z, and P.
+`mem[A]`: memory contents at address A.
+`SEXT(immediate)`: sign-extend immediate to 16-bits.
+`ZEXT(immediate)`: zero-extend immediate to 16 bits.
 
 ## ADD
 ```
