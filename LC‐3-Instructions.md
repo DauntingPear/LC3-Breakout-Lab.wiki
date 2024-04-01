@@ -146,7 +146,7 @@ Originally authored by Mark. D Hill on 03/14/2007. Updated by Adrian Brady 03/28
  15  14  13  12  11  10   9   8   7   6   5   4   3   2   1   0
 ```
 
- ### TRAP Codes
+ ## TRAP Codes
 ```
  +------+-----------+---------------------------------------------------------------------------------------+
  | HALT | TRAP 0x25 | Halts execution and prints message to console.                                        |
